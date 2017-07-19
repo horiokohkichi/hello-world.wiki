@@ -1,7 +1,5 @@
 Welcome to the hello-world wiki!
 
-### Markdown Reference
-+ 例えばリストの見出し
-  1. 小見出しインデント
-  2. 小見出しインテンツ
-+ 例えばリストの見出し
+### Reference
++ [emoji cheat sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet/)
++ [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
